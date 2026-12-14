@@ -6,9 +6,14 @@
 
 ## Suomi
 
-*Voimassa alkaen 14.12.2026 · Sovelluksen versio 0.1.x*
+*Voimassa alkaen 14.12.2026*
 
 Tilausvahti on Android-sovellus, jolla seurataan toistuvia tilauksia (esim. suoratoistopalvelut, lehdet, vakuutukset), niiden veloituksia ja määräaikoja. **Sovellus käsittelee tietojasi vain omalla laitteellasi. Kehittäjä ei kerää, vastaanota eikä jaa mitään tietoja.**
+
+### Kehittäjä
+
+Mide's Touch  
+Yhteystieto: easytrail.dev@gmail.com
 
 ### Mitä tietoja sovellus käsittelee
 
@@ -51,8 +56,8 @@ Asetuksista voit tallentaa tietosi JSON-varmuuskopioksi tai CSV-tiedostoiksi (ti
 |---|---|
 | Ilmoitukset (POST_NOTIFICATIONS) | Muistutukset veloituksista, irtisanomisen määräajoista ja kokeilujaksoista. Ilmoituksessa näkyy tilauksen nimi, päivämäärä ja summa; näkyvyys lukitusnäytöllä määräytyy laitteesi asetuksista. Voit kieltää luvan, jolloin sovellus toimii ilman muistutuksia. |
 | Käynnistys valmistuttua (RECEIVE_BOOT_COMPLETED) | Muistutusten ajastus palautetaan puhelimen uudelleenkäynnistyksen jälkeen. |
-| Herätyksenesto ja etualapalvelu (WAKE_LOCK, FOREGROUND_SERVICE) | Taustatyökirjasto (WorkManager) ajaa päivittäisen muistutustarkistuksen luotettavasti. |
-| Verkon tila (ACCESS_NETWORK_STATE) | Lisää sama taustatyökirjasto; sovellus ei käytä sitä tietojen lähettämiseen. |
+| Herätyksenesto (WAKE_LOCK) | Taustatyökirjasto (WorkManager) pitää laitteen hetken hereillä päivittäisen muistutustarkistuksen ajan. |
+| Verkon tila (ACCESS_NETWORK_STATE) | Oikeuden lisää sama taustatyökirjasto; sovellus ei käytä sitä tietojen lähettämiseen. |
 | Sovelluksen sisäinen oikeus (…DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION) | AndroidX-kirjaston lisäämä; suojaa sovelluksen sisäisiä viestejä eikä anna pääsyä tietoihisi. |
 
 Sovellus ei pyydä oikeutta sijaintiin, kontakteihin, kameraan, mikrofoniin, tiedostoihisi tai puhelimen tunnisteisiin.
@@ -71,17 +76,18 @@ Sovellus ei ole suunnattu lapsille, eikä se kerää tietoa kenestäkään. "Lap
 
 Jos seloste muuttuu, päivitetty versio julkaistaan tässä osoitteessa ja voimaantulopäivä päivitetään. Merkittävistä muutoksista kerrotaan sovelluksen julkaisutiedoissa.
 
-### Yhteystieto
-
-easytrail.dev@gmail.com
-
 ---
 
 ## English
 
-*Effective 14 December 2026 · App version 0.1.x*
+*Effective 14 December 2026*
 
 Tilausvahti ("Subscription Guard") is an Android app for tracking recurring subscriptions (streaming services, magazines, insurance, etc.), their charges and deadlines. **The app processes your data only on your own device. The developer does not collect, receive or share any data.**
+
+### Developer
+
+Mide's Touch  
+Contact: easytrail.dev@gmail.com
 
 ### What data the app handles
 
@@ -124,7 +130,7 @@ In Settings you can save your data as a JSON backup or as CSV files (subscriptio
 |---|---|
 | Notifications (POST_NOTIFICATIONS) | Reminders about charges, cancellation deadlines and trial endings. A notification shows the subscription name, date and amount; visibility on the lock screen follows your device settings. You can deny it and the app works without reminders. |
 | Run at startup (RECEIVE_BOOT_COMPLETED) | Restores reminder scheduling after the phone restarts. |
-| Wake lock and foreground service (WAKE_LOCK, FOREGROUND_SERVICE) | The background-work library (WorkManager) runs the daily reminder check reliably. |
+| Wake lock (WAKE_LOCK) | The background-work library (WorkManager) keeps the device awake briefly while the daily reminder check runs. |
 | Network state (ACCESS_NETWORK_STATE) | Added by the same library; the app does not use it to send data. |
 | App-internal permission (…DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION) | Added by an AndroidX library; protects the app's internal broadcasts and gives no access to your data. |
 
@@ -143,8 +149,3 @@ The app is not directed at children and collects no data from anyone. "Kids and 
 ### Changes
 
 If this policy changes, the updated version will be published at this address and the effective date updated. Significant changes will be mentioned in the app's release notes.
-
-### Contact
-
-easytrail.dev@gmail.com
-
