@@ -6,7 +6,7 @@
 
 ## Suomi
 
-*Voimassa alkaen 15.12.2026 (sovelluksen versio 0.2.1)*
+*Voimassa alkaen 15.12.2026 (sovelluksen versio 0.2.2)*
 
 Tilausvahti on Android-sovellus, jolla seurataan toistuvia tilauksia (esim. suoratoistopalvelut, lehdet, vakuutukset), niiden veloituksia ja määräaikoja. **Sovellus käsittelee tietojasi vain omalla laitteellasi. Kehittäjä ei kerää, vastaanota eikä jaa mitään tietoja.**
 
@@ -19,7 +19,7 @@ Yhteystieto: easytrail.dev@gmail.com
 
 Vain sen, minkä itse syötät tai mikä syntyy sovelluksen käytöstä:
 
-- tilausten tiedot: nimi, kategoria, palveluntarjoaja, hinta ja mahdollinen normaalihinta (kampanjan tai kokeilun jälkeen), laskutusjakso, aloitus-, veloitus-, sitoutumisen päättymis- ja kokeilun päättymispäivät, irtisanomisaika, maksutapa (valinta: esim. kortti, e-lasku, suoraveloitus) ja tieto siitä, veloitetaanko maksu automaattisesti, muistiinpanot (vapaa tekstikenttä, johon kirjoitat mitä haluat), irtisanomislinkki ja väri
+- tilausten tiedot: nimi, kategoria, palveluntarjoaja, hinta ja mahdollinen normaalihinta (kampanjan tai kokeilun jälkeen), laskutusjakso, aloitus-, veloitus-, sitoutumisen päättymis- ja kokeilun päättymispäivät, irtisanomisaika, irtisanomis- ja päättymispäivä (jos tilaus on irtisanottu), maksutapa (valinta: esim. kortti, e-lasku, suoraveloitus) ja tieto siitä, veloitetaanko maksu automaattisesti, muistiinpanot (vapaa tekstikenttä, johon kirjoitat mitä haluat), irtisanomislinkki ja väri
 - **käyttäjät:** jos lisäät sovellukseen käyttäjiä (esim. perheenjäseniä), sovellus tallentaa heidän nimensä ja värinsä sekä sen, mitkä tilaukset kuuluvat kenellekin ja jaetaanko kulut. Tiedot ovat vain laitteellasi, eikä niitä välitetä kenellekään
 - **maksukortit:** jos lisäät kortin, sovellus tallentaa vain sen nimen (esim. "Visa ••4417"), **enintään 4 viimeistä numeroa** ja voimassaolon kuukauden ja vuoden. Koko korttinumeroa, turvakoodia tai haltijan nimeä ei kysytä eikä tallenneta, ja sovellus hylkää yli 4 numeron sarjan kortin nimessä
 - maksuhistoria ja hinnanmuutokset, jotka sovellus kirjaa tilauksistasi
@@ -85,7 +85,7 @@ Jos seloste muuttuu, päivitetty versio julkaistaan tässä osoitteessa ja voima
 
 ## English
 
-*Effective 15 December 2026 (app version 0.2.1)*
+*Effective 15 December 2026 (app version 0.2.2)*
 
 Tilausvahti ("Subscription Guard") is an Android app for tracking recurring subscriptions (streaming services, magazines, insurance, etc.), their charges and deadlines. **The app processes your data only on your own device. The developer does not collect, receive or share any data.**
 
@@ -98,7 +98,7 @@ Contact: easytrail.dev@gmail.com
 
 Only what you enter or what the app generates while you use it:
 
-- subscription details: name, category, provider, price and an optional normal price (after a promotion or trial), billing cycle, start / charge / commitment-end / trial-end dates, notice period, payment method (a choice, e.g. card, e-invoice, direct debit) and whether it is charged automatically, notes (a free-text field where you can write anything), a cancellation link and a colour
+- subscription details: name, category, provider, price and an optional normal price (after a promotion or trial), billing cycle, start / charge / commitment-end / trial-end dates, notice period, cancellation and end dates (if the subscription has been cancelled), payment method (a choice, e.g. card, e-invoice, direct debit) and whether it is charged automatically, notes (a free-text field where you can write anything), a cancellation link and a colour
 - **users:** if you add users to the app (e.g. family members), it stores their names and colours, which subscriptions belong to whom and whether costs are split. This stays on your device and is not passed on to anyone
 - **payment cards:** if you add a card, the app stores only its label (e.g. "Visa ••4417"), **at most the last 4 digits** and the expiry month and year. The full card number, security code or cardholder name is never asked for or stored, and the app rejects a run of more than 4 digits in a card label
 - payment history and price changes the app records for your subscriptions
